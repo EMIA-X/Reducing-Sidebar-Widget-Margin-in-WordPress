@@ -19,3 +19,7 @@ margin-bottom: 15px !important;
 }
 
 مشکل برطرف خواهد شد.
+
+## Documentation | راهنمای فارسی
+
+[Persian guide: reducing widget and heading spacing](https://zehnamouz.ir/reducing-sidebar-widget-margin-in-wordpress/) — آموزش کاهش فاصله ابزارک و عنوان ابزارک، منتشرشده در ذهن‌آموز.
